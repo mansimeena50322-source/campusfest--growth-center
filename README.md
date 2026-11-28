@@ -40,8 +40,8 @@
 
 | # | Deliverable | Where |
 |---|---|---|
-| 1 | 3-slide strategy deck (PDF) | Claude Slides deck → export to PDF; `[Your Name]` is on slide 1 |
-| 2 | Working Growth Center: dashboard, deal & campaign manager, AI copilot | Live link: `https://<your-app>.vercel.app` · code: this repository · deploy guide: [`DEPLOY.md`](DEPLOY.md) |
+| 1 | 3-slide strategy deck (PDF) | Claude Slides deck → export to PDF; `Mansi Meena` is on slide 1 |
+| 2 | Working Growth Center: dashboard, deal & campaign manager, AI copilot | Live link: `[https://<your-app>.vercel.app](https://campusfest-growth-center-2fbj.vercel.app)` · code: this repository · deploy guide: [`DEPLOY.md`](DEPLOY.md) |
 | 3 | This README | `README.md` |
 | 4 | Reproducible analysis | Phase 1 audit scripts in `analysis/phase1/`; app checks in `scripts/verify-api.mjs` (34 end-to-end assertions) |
 
