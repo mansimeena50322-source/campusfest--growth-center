@@ -1,8 +1,8 @@
 # CampusFest Growth Center: Challenge B, Sponsorship Growth
 
 **Goal:** collect as much sponsorship cash as possible before the festival.
-**Live app:** `https://<your-app>.vercel.app` (see [`DEPLOY.md`](DEPLOY.md)).
-**City:** Mumbai. **Author:** [Your Name]
+**Live app:** `[https://<your-app>.vercel.app](https://campusfest-growth-center-2fbj.vercel.app)` (see [`DEPLOY.md`](DEPLOY.md)).
+**City:** Mumbai. **Author:** Mansi Meena 22EX23016
 
 | Headline | Value | Tag |
 |---|---|---|
